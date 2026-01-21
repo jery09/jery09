@@ -1,0 +1,47 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Jules Verne",
+            "email": "jules.verne@example.com",
+            "balance": 5123.45
+        }
+    ],
+    "transactions": [
+        {
+            "id": 1,
+            "userId": 1,
+            "description": "Book Store",
+            "amount": -25.5,
+            "date": "2024-08-20"
+        },
+        {
+            "id": 2,
+            "userId": 1,
+            "description": "Salary Deposit",
+            "amount": 2000.0,
+            "date": "2024-08-15"
+        },
+        {
+            "id": 3,
+            "userId": 1,
+            "description": "Grocery Store",
+            "amount": -75.2,
+            "date": "2024-08-12"
+        },
+        {
+            "id": 4,
+            "userId": 1,
+            "description": "Online Subscription",
+            "amount": -9.99,
+            "date": "2024-08-01"
+        },
+        {
+            "id": 5,
+            "userId": 1,
+            "description": "Test Deposit",
+            "amount": 123.45,
+            "date": "2025-08-21"
+        }
+    ]
+}
